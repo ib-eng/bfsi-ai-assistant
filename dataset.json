@@ -1,0 +1,101 @@
+[
+  {
+    "instruction": "Respond professionally to BFSI query",
+    "input": "Am I eligible for a personal loan?",
+    "output": "Loan eligibility depends on your income, credit profile, and internal policy guidelines."
+  },
+  {
+    "instruction": "Respond professionally to BFSI query",
+    "input": "How can I check my loan status?",
+    "output": "You may check your loan status through the official portal or by contacting customer support."
+  },
+  {
+    "instruction": "Respond professionally to BFSI query",
+    "input": "Explain EMI schedule.",
+    "output": "An EMI schedule provides details of monthly repayment amounts including principal and interest components."
+  },
+
+  {
+  "instruction": "Respond professionally to BFSI query",
+  "input": "What is a credit score?",
+  "output": "A credit score is a numerical representation of your creditworthiness based on your repayment behavior."
+},
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "What documents are required for a home loan?",
+  "output": "Home loan applications generally require identity proof, address proof, income proof, and property documents."
+},
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "What happens if I miss an EMI?",
+  "output": "Missing an EMI may result in late payment charges and may negatively impact your credit profile."
+},
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "What is loan foreclosure?",
+  "output": "Loan foreclosure refers to closing your loan before the end of the tenure by paying the outstanding principal."
+},
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "What is processing fee in loans?",
+  "output": "Processing fee is a one-time charge collected by lenders for evaluating and processing a loan application."
+},
+
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "What is KYC?",
+  "output": "KYC refers to Know Your Customer procedures used by financial institutions to verify the identity of clients."
+},
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "What is a fixed interest rate?",
+  "output": "A fixed interest rate remains constant throughout the loan tenure."
+},
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "What is a floating interest rate?",
+  "output": "A floating interest rate changes periodically based on market conditions."
+},
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "How is EMI calculated?",
+  "output": "EMI is calculated based on the loan amount, interest rate, and tenure using a standard amortization formula."
+},
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "Can I prepay my loan?",
+  "output": "Many lenders allow prepayment of loans subject to applicable charges and terms."
+},
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "What is loan tenure?",
+  "output": "Loan tenure refers to the duration over which the borrower agrees to repay the loan."
+},
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "Why was my loan application rejected?",
+  "output": "Loan rejection may occur due to low credit score, insufficient income, or non-compliance with eligibility criteria."
+},
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "What is a personal loan?",
+  "output": "A personal loan is an unsecured loan provided based on the borrower's creditworthiness."
+},
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "What is a home loan?",
+  "output": "A home loan is a secured loan used for purchasing, constructing, or renovating residential property."
+},
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "What is loan disbursement?",
+  "output": "Loan disbursement is the process by which approved loan funds are released to the borrower."
+},
+
+{
+  "instruction": "Respond professionally to BFSI query",
+  "input": "What is KYC?",
+  "output": "KYC (Know Your Customer) is a regulatory process used by financial institutions to verify the identity of customers before providing financial services."
+}
+
+]
